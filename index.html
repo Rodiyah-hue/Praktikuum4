@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Praktikum Minggu 3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+    <!-- ── NAVBAR ─────────────────────── -->
+  <nav class="navbar">
+    <div class="navbar__logo">
+       <span class="logo-icon">&#127800;</span>
+      <span class="logo-text">Rodiyahhh</span>
+    </div>
+
+    <ul class="navbar__links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#portfolio">Portofolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="navbar__cta">
+      <a href="#hire" class="btn-primary">Hire Me</a>
+       <button id="dark-toggle" class="dark-btn">🌙 Dark Mode</button>
+    </div>
+  </nav>
+ 
+  <!-- ── HERO SECTION ────────────────── -->
+  <section class="hero" id="home">
+  <div class="container hero-wrapper">
+
+    <!-- FOTO -->
+    <div class="hero__image">
+      <img src="profile.jpg" alt="Foto Saya">
+    </div>
+
+    <!-- TEXT -->
+    <div class="hero__content">
+      <span class="hero__badge">Available for Work</span>
+      <h1 class="hero__title">
+        Hi, saya<span class="highlight">Rodiyah</span><br>
+        Web Developer
+      </h1>
+      <p class="hero__desc">
+        Saya adalah mahasiswa yang memiliki minat besar di bidang IT.Saya senang mempelajari teknologi baru dan terus mengembangkan kemampuan dalam membangun website yang modern, responsif, dan user-friendly.
+        Mari buat sesuatu yang luar biasa bersama
+      </p>
+    </div>
+  </div>
+</section>
+
+  <!-- ── SKILLS SECTION ──────────────── -->
+  <section class="skills" id="about">
+    <div class="container">
+      <h2 class="section-title">Keahlian Saya</h2>
+      <p class="section-subtitle">Teknologi yang saya kuasai</p>
+
+      <div class="skills__grid">
+
+        <div class="skill-card">
+          <div class="skill-card__icon">&#128195;</div>
+          <h3>HTML</h3>
+          <p>Semantic markup, aksesibilitas, dan struktur dokumen yang baik.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">&#127912;</div>
+          <h3>CSS</h3>
+          <p>Flexbox, Grid, animasi, dan responsive design untuk semua layar.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">&#9889;</div>
+          <h3>JavaScript</h3>
+          <p>DOM manipulation, Fetch API, dan logika interaktif modern.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">&#128279;</div>
+          <h3>Git & GitHub</h3>
+          <p>Version control, branching, dan kolaborasi tim secara profesional.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">&#9881;</div>
+          <h3>python</h3>
+          <p>Clean, efficient, dan scalable untuk berbagai kebutuhan pengembangan aplikasi.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">&#128640;</div>
+          <h3>MySQL</h3>
+          <p>Mengelola data dengan query terstruktur dan performa yang stabil.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+   <!-- ── PORTFOLIO SECTION ─────────────── -->
+<section class="portfolio" id="portfolio">
+  <div class="container">
+    <h2 class="section-title">Projek Saya</h2>
+    <p class="section-subtitle">Beberapa projek sederhana yang pernah saya buat</p>
+
+    <div class="portfolio__grid">
+      <div class="portfolio-card">
+        <img src="projek1.jpg" alt="Projek 1">
+        <h3>Website Profile</h3>
+        <p>Website Profile menggunakan HTML</p>
+      </div>
+      <!-- Projek 2 -->
+  <div class="portfolio-card">
+    <img src="loginn.jpg" alt="Projek 2">
+    <h3>Login form</h3>
+    <p>Login form sederhana menggunakan python</p>
+  </div>
+  <!-- Projek 3 -->
+  <div class="portfolio-card">
+    <img src="projek3.jpg" alt="Projek 3">
+    <h3>Aplikasi sederhana</h3>
+    <p>Aplikasi sederhana menggunakan JavaScript</p>
+  </div>
+  <!-- Projek 4 -->
+   <div class="portfolio-card">
+        <img src="projek4.jpg" alt="Projek 4">
+        <h3>Website Portofolio</h3>
+        <p>Website Portofolio menggunakan HTML dan CSS</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ── CONTACT SECTION ─────────────── -->
+<section class="contact" id="contact">
+  <div class="container">
+    <h2 class="section-title">Contact Me👇</h2>
+
+    <div class="contact-links">
+      📧Email: 
+         <a href="mailto:rodiyahgultom44@gmail.com">
+          rodiyahgultom44@gmail.com
+        </a><br>
+      
+
+      📱WhatsApp: 
+        <a href="https://wa.me/6282272280752" target="_blank">
+          Chat via WhatsApp
+        </a><br>
+      
+
+       📸Instagram: 
+        <a href="https://instagram.com/rodiyah._1" target="_blank">
+          @rodiyah._1
+        </a>
+      
+    </div>
+  </div>
+</section>
+<!-- ── HIRE ME FORM ─────────────── -->
+<section class="hire" id="hire">
+  <div class="container">
+    <h2 class="section-title">Hire Me</h2>
+
+    <form class="hire-form">
+      <input type="text" placeholder="Nama Lengkap" required>
+      <input type="tel" placeholder="Nomor HP" required>
+      <textarea placeholder="Tulis pesan Anda..." required></textarea>
+      <button type="submit" class="btn-primary">Kirim Pesan</button>
+    </form>
+  </div>
+</section>
+
+<!-- ── COUNTER SEDERHANA ──────────────── -->
+<section class="counter-section">
+  <h2>Sudah berapa gelas kamu minum hari ini?</h2>
+  <div class="counter-container">
+    <button id="btn-kurang" class="counter-btn">−</button>
+    <span id="angka-counter">0</span>
+    <button id="btn-tambah" class="counter-btn">+</button>
+  </div>
+  <p id="counter-pesan">Yuk mulai minum air!</p>
+   <div id="confetti"></div>
+</section>
+
+    <!-- ── VALIDASI FORM ──────────────────────── -->
+<section class="form-section">
+  <h2>Hubungi Saya</h2>
+  <div class="form-container">
+    <input type="text" id="input-nama" placeholder="Nama lengkap" />
+    <input type="email" id="input-email" placeholder="Alamat email" />
+    <textarea id="input-pesan" placeholder="Pesan kamu..." rows="4"></textarea>
+    <button id="btn-kirim">Kirim Pesan</button>
+    <div id="form-feedback" class="feedback hidden"></div>
+  </div>
+</section>
+
+    <!-- ── FOOTER ──────────────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <span class="footer__brand">&#127800; Rodiyahhh</span>
+        <p class="footer__copy">
+          &copy; 2026 RODIYAH. Dibuat dengan HTML & CSS murni.
+        </p>
+        <div class="footer__links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+        </div>
+      </div>
+    </div>
+
+</footer>
+ <script src="script.js"></script>
+</body>
+</html>
